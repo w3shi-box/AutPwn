@@ -1,0 +1,3 @@
+- name: Debug Claude input
+  shell: bash
+  run: echo "Claude input: ${{ github.event.comment.body }}"
